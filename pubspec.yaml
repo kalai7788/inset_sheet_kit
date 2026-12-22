@@ -1,0 +1,13 @@
+name: inset_sheet_kit
+description: Flutter bottom sheets that scroll above the keyboard and respect device safe areas.
+version: 0.1.0
+repository: https://github.com/kalai7788/inset_sheet_kit
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
